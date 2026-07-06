@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Optimización para Motores de Búsqueda -->
+    <meta name="description" content="Portfolio personal">
+    <meta name="keywords" content="Portfolio,proyectos,datos,validación,etiquetas,profecional,presentación ">
+    <meta name="author" content="Jonatan Jubert">
+    <link rel="stylesheet" href="estilo/estilos.css">
+
+    
+
+<!-- Permite indexación -->
+    <meta name="robots" content="index, follow">
+
+<!-- TItulo mostrado en la hoja del navegador -->
+    <title>Portfolio - Jonatan Jubert</title>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Jonatan Jubert</h1>
+        <h2>Desarrollador Web Junior</h2>
+
+<!-- NAV con link a las demas paginas-->
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="sobre-mi">
+            <h2>Sobre mí</h2>
+            <p>
+                Soy estudiante de la Tecnicatura Universitaria en Tecnologías de la Programación.
+                Me interesa el desarrollo web, bases de datos y la automatización de procesos.
+            </p>
+            <div>
+                <!-- FOTITO -->
+                <img src="img/patito.jpg" alt="Foto de prueba" width="200">
+           </div>
+<!-- LIST con algunos de los lenuajes que conozco-->
+            <h3>Tecnologías</h3>
+
+            <ul>
+                <li class="tag">HTML5</li>
+                <li class="tag">CSS3</li>
+                <li class="tag">JavaScript</li>
+                <li class="tag">Python</li>
+                <li class="tag">SQL</li>
+                <li class="tag">C#</li>
+            </ul>
+        </section>
+
+<!-- SECTION con algunos proyectos -->
+        <section id="proyectos">
+            <h2>Mis Proyectos</h2>
+
+            <article class="card">
+                <h3>Python</h3>
+                <p>Sistema de gestión de gastos personales.</p>
+            </article>
+
+            <article class="card">
+                <h3>Power Apps</h3>
+                <p>Aplicación de etiquetas químicas con Power Apps.</p>
+            </article>
+
+            <article class="card">
+                <h3>Power BI</h3>
+                <p>Dashboard meteorológico con Power BI.</p>
+            </article>
+        </section>
+
+<!-- SECTION con info de contacto-->
+        <section id="contacto">
+            <h2>Contacto</h2>
+
+            <form>
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" rows="5" required></textarea>
+
+                <button class="btn-primary" type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Todos los derechos reservados.</p>
+        <p>Fecha de publicación: 07 de junio de 2026</p>
+        <address>Email: jonatan_jubert@hotmail.com</address>
+        
+        <a href="https://linkedin.com">LinkedIn</a>
+        <a href="https://github.com">GitHub</a>
+        <a href="https://instagram.com">Instagram</a>
+    </footer>
+
+</body>
+
+</html>
